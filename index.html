@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de cliente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="formulario">
+        <h1>😺Cadastro de Clientes😺</h1>
+
+        <!--formulario para cadastro-->
+        <form id="formulario" class="cadastro">
+            <h2><strong>Entre para o nosso grupo vip</strong><br>
+                Realize aqui o seu cadastro e ganhe itens e preços exclusivos!</h2>
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" placeholder="digite seu nome">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="digite seu E-mail">
+
+            <label for="telefone">telefone</label>
+            <input type="number" id="telefone" placeholder="digite seu telefone">
+
+            <button id="add" type="submit">Adicionar cadastro</button>
+            <!--lista dos clientes já cadastrados-->
+        </form>
+        <section class="lista">
+            <h2>clientes já cadastrados</h2>
+            <div id="listaClientes">
+
+            </div>
+        </section>
+        <script src="script.js"></script>
+    </main>
+
+</body>
+
+</html>
